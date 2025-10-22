@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "577156793782",
+    "project_id": "mealmatesapp-22dd1",
+    "storage_bucket": "mealmatesapp-22dd1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:577156793782:android:1b93d9928d1d82c21ced17",
+        "android_client_info": {
+          "package_name": "com.example.mealmates_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQKuecCvoCvf8CP5J1pJjPBs092GhuYNg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

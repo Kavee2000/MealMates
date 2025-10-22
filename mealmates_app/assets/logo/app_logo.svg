@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="240" fill="#2E7D32" stroke="#1B5E20" stroke-width="8"/>
+  
+  <!-- Inner circle -->
+  <circle cx="256" cy="256" r="180" fill="#4CAF50"/>
+  
+  <!-- Fork -->
+  <g transform="translate(200, 180)">
+    <!-- Fork handle -->
+    <rect x="0" y="40" width="8" height="80" fill="#1B5E20" rx="4"/>
+    
+    <!-- Fork prongs -->
+    <rect x="-8" y="20" width="4" height="20" fill="#1B5E20" rx="2"/>
+    <rect x="-2" y="20" width="4" height="20" fill="#1B5E20" rx="2"/>
+    <rect x="4" y="20" width="4" height="20" fill="#1B5E20" rx="2"/>
+    
+    <!-- Fork base -->
+    <rect x="-6" y="35" width="20" height="8" fill="#1B5E20" rx="4"/>
+  </g>
+  
+  <!-- Knife -->
+  <g transform="translate(280, 180)">
+    <!-- Knife handle -->
+    <rect x="0" y="40" width="8" height="80" fill="#1B5E20" rx="4"/>
+    
+    <!-- Knife blade -->
+    <path d="M-20 20 L8 20 L8 40 L-20 40 Z" fill="#1B5E20"/>
+    <path d="M-20 20 L-8 30 L8 30 L8 20 Z" fill="#2E7D32"/>
+  </g>
+  
+  <!-- Decorative elements -->
+  <circle cx="256" cy="256" r="160" fill="none" stroke="#66BB6A" stroke-width="2" opacity="0.3"/>
+  <circle cx="256" cy="256" r="140" fill="none" stroke="#81C784" stroke-width="1" opacity="0.2"/>
+</svg>

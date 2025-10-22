@@ -1,0 +1,1006 @@
+{
+  "appTitle": "MealMates",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  "settings": "Settings",
+  "@settings": {
+    "description": "Settings screen title"
+  },
+  "language": "Language",
+  "@language": {
+    "description": "Language setting label"
+  },
+  "selectLanguage": "Select Language",
+  "@selectLanguage": {
+    "description": "Language selection dialog title"
+  },
+  "english": "English",
+  "@english": {
+    "description": "English language option"
+  },
+  "sinhala": "සිංහල (Sinhala)",
+  "@sinhala": {
+    "description": "Sinhala language option"
+  },
+  "tamil": "தமிழ் (Tamil)",
+  "@tamil": {
+    "description": "Tamil language option"
+  },
+  "account": "Account",
+  "@account": {
+    "description": "Account section header"
+  },
+  "editProfile": "Edit Profile",
+  "@editProfile": {
+    "description": "Edit profile option"
+  },
+  "updatePersonalInfo": "Update your personal information",
+  "@updatePersonalInfo": {
+    "description": "Edit profile subtitle"
+  },
+  "changePassword": "Change Password",
+  "@changePassword": {
+    "description": "Change password option"
+  },
+  "updatePassword": "Update your password",
+  "@updatePassword": {
+    "description": "Change password subtitle"
+  },
+  "accountVerification": "Account Verification",
+  "@accountVerification": {
+    "description": "Account verification option"
+  },
+  "verifyAccount": "Verify your account",
+  "@verifyAccount": {
+    "description": "Account verification subtitle"
+  },
+  "notifications": "Notifications",
+  "@notifications": {
+    "description": "Notifications section header"
+  },
+  "enableNotifications": "Enable Notifications",
+  "@enableNotifications": {
+    "description": "Enable notifications option"
+  },
+  "receiveNotifications": "Receive notifications about matches and updates",
+  "@receiveNotifications": {
+    "description": "Enable notifications subtitle"
+  },
+  "emailNotifications": "Email Notifications",
+  "@emailNotifications": {
+    "description": "Email notifications option"
+  },
+  "receiveEmailUpdates": "Receive email updates",
+  "@receiveEmailUpdates": {
+    "description": "Email notifications subtitle"
+  },
+  "pushNotifications": "Push Notifications",
+  "@pushNotifications": {
+    "description": "Push notifications option"
+  },
+  "receivePushUpdates": "Receive push notifications",
+  "@receivePushUpdates": {
+    "description": "Push notifications subtitle"
+  },
+  "locationServices": "Location Services",
+  "@locationServices": {
+    "description": "Location services option"
+  },
+  "allowLocationAccess": "Allow location access for better matching",
+  "@allowLocationAccess": {
+    "description": "Location services subtitle"
+  },
+  "appSettings": "App Settings",
+  "@appSettings": {
+    "description": "App settings section header"
+  },
+  "darkMode": "Dark Mode",
+  "@darkMode": {
+    "description": "Dark mode option"
+  },
+  "useDarkTheme": "Use dark theme",
+  "@useDarkTheme": {
+    "description": "Dark mode subtitle"
+  },
+  "clearCache": "Clear Cache",
+  "@clearCache": {
+    "description": "Clear cache option"
+  },
+  "freeUpStorage": "Free up storage space",
+  "@freeUpStorage": {
+    "description": "Clear cache subtitle"
+  },
+  "support": "Support",
+  "@support": {
+    "description": "Support section header"
+  },
+  "helpSupport": "Help & Support",
+  "@helpSupport": {
+    "description": "Help and support option"
+  },
+  "getHelpContact": "Get help and contact support",
+  "@getHelpContact": {
+    "description": "Help and support subtitle"
+  },
+  "sendFeedback": "Send Feedback",
+  "@sendFeedback": {
+    "description": "Send feedback option"
+  },
+  "shareThoughts": "Share your thoughts with us",
+  "@shareThoughts": {
+    "description": "Send feedback subtitle"
+  },
+  "rateApp": "Rate App",
+  "@rateApp": {
+    "description": "Rate app option"
+  },
+  "rateOnStore": "Rate us on app store",
+  "@rateOnStore": {
+    "description": "Rate app subtitle"
+  },
+  "about": "About",
+  "@about": {
+    "description": "About section header"
+  },
+  "privacyPolicy": "Privacy Policy",
+  "@privacyPolicy": {
+    "description": "Privacy policy option"
+  },
+  "termsOfService": "Terms of Service",
+  "@termsOfService": {
+    "description": "Terms of service option"
+  },
+  "version": "Version",
+  "@version": {
+    "description": "App version label"
+  },
+  "home": "Home",
+  "@home": {
+    "description": "Home navigation label"
+  },
+  "donations": "Donations",
+  "@donations": {
+    "description": "Donations navigation label"
+  },
+  "matches": "Matches",
+  "@matches": {
+    "description": "Matches navigation label"
+  },
+  "chat": "Chat",
+  "@chat": {
+    "description": "Chat navigation label"
+  },
+  "profile": "Profile",
+  "@profile": {
+    "description": "Profile navigation label"
+  },
+  "login": "Login",
+  "@login": {
+    "description": "Login button text"
+  },
+  "signup": "Sign Up",
+  "@signup": {
+    "description": "Sign up button text"
+  },
+  "logout": "Log Out",
+  "@logout": {
+    "description": "Logout button text"
+  },
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button text"
+  },
+  "confirm": "Confirm",
+  "@confirm": {
+    "description": "Confirm button text"
+  },
+  "save": "Save",
+  "@save": {
+    "description": "Save button text"
+  },
+  "edit": "Edit",
+  "@edit": {
+    "description": "Edit button text"
+  },
+  "delete": "Delete",
+  "@delete": {
+    "description": "Delete button text"
+  },
+  "send": "Send",
+  "@send": {
+    "description": "Send button text"
+  },
+  "create": "Create",
+  "@create": {
+    "description": "Create button text"
+  },
+  "view": "View",
+  "@view": {
+    "description": "View button text"
+  },
+  "contact": "Contact",
+  "@contact": {
+    "description": "Contact button text"
+  },
+  "call": "Call",
+  "@call": {
+    "description": "Call button text"
+  },
+  "message": "Message",
+  "@message": {
+    "description": "Message button text"
+  },
+  "welcome": "Welcome",
+  "@welcome": {
+    "description": "Welcome screen title"
+  },
+  "welcomeToMealMates": "Welcome to MealMates",
+  "@welcomeToMealMates": {
+    "description": "Welcome message"
+  },
+  "connectingCommunities": "Connecting communities through food sharing",
+  "@connectingCommunities": {
+    "description": "App description"
+  },
+  "getStarted": "Get Started",
+  "@getStarted": {
+    "description": "Get started button"
+  },
+  "alreadyHaveAccount": "Already have an account?",
+  "@alreadyHaveAccount": {
+    "description": "Login prompt"
+  },
+  "dontHaveAccount": "Don't have an account?",
+  "@dontHaveAccount": {
+    "description": "Signup prompt"
+  },
+  "email": "Email",
+  "@email": {
+    "description": "Email field label"
+  },
+  "password": "Password",
+  "@password": {
+    "description": "Password field label"
+  },
+  "confirmPassword": "Confirm Password",
+  "@confirmPassword": {
+    "description": "Confirm password field label"
+  },
+  "fullName": "Full Name",
+  "@fullName": {
+    "description": "Full name field label"
+  },
+  "phoneNumber": "Phone Number",
+  "@phoneNumber": {
+    "description": "Phone number field label"
+  },
+  "forgotPassword": "Forgot Password?",
+  "@forgotPassword": {
+    "description": "Forgot password link"
+  },
+  "resetPassword": "Reset Password",
+  "@resetPassword": {
+    "description": "Reset password button"
+  },
+  "sendResetLink": "Send Reset Link",
+  "@sendResetLink": {
+    "description": "Send reset link button"
+  },
+  "backToLogin": "Back to Login",
+  "@backToLogin": {
+    "description": "Back to login button"
+  },
+  "selectRole": "Select Your Role",
+  "@selectRole": {
+    "description": "Role selection title"
+  },
+  "donor": "Donor",
+  "@donor": {
+    "description": "Donor role"
+  },
+  "recipient": "Recipient",
+  "@recipient": {
+    "description": "Recipient role"
+  },
+  "donorDescription": "Share surplus food with those in need",
+  "@donorDescription": {
+    "description": "Donor role description"
+  },
+  "recipientDescription": "Find and request food donations",
+  "@recipientDescription": {
+    "description": "Recipient role description"
+  },
+  "continueButton": "Continue",
+  "@continueButton": {
+    "description": "Continue button"
+  },
+  "dashboard": "Dashboard",
+  "@dashboard": {
+    "description": "Dashboard title"
+  },
+  "recentDonations": "Recent Donations",
+  "@recentDonations": {
+    "description": "Recent donations section"
+  },
+  "nearbyDonations": "Nearby Donations",
+  "@nearbyDonations": {
+    "description": "Nearby donations section"
+  },
+  "quickActions": "Quick Actions",
+  "@quickActions": {
+    "description": "Quick actions section"
+  },
+  "createDonation": "Create Donation",
+  "@createDonation": {
+    "description": "Create donation button"
+  },
+  "findFood": "Find Food",
+  "@findFood": {
+    "description": "Find food button"
+  },
+  "viewAll": "View All",
+  "@viewAll": {
+    "description": "View all button"
+  },
+  "noDonationsFound": "No donations found",
+  "@noDonationsFound": {
+    "description": "No donations message"
+  },
+  "loading": "Loading...",
+  "@loading": {
+    "description": "Loading message"
+  },
+  "donationDetails": "Donation Details",
+  "@donationDetails": {
+    "description": "Donation details title"
+  },
+  "donationTitle": "Title",
+  "@donationTitle": {
+    "description": "Donation title field"
+  },
+  "donationDescription": "Description",
+  "@donationDescription": {
+    "description": "Donation description field"
+  },
+  "quantity": "Quantity",
+  "@quantity": {
+    "description": "Quantity field"
+  },
+  "expiryDate": "Expiry Date",
+  "@expiryDate": {
+    "description": "Expiry date field"
+  },
+  "location": "Location",
+  "@location": {
+    "description": "Location field"
+  },
+  "category": "Category",
+  "@category": {
+    "description": "Category field"
+  },
+  "requestDonation": "Request Donation",
+  "@requestDonation": {
+    "description": "Request donation button"
+  },
+  "myDonations": "My Donations",
+  "@myDonations": {
+    "description": "My donations title"
+  },
+  "myRequests": "My Requests",
+  "@myRequests": {
+    "description": "My requests title"
+  },
+  "status": "Status",
+  "@status": {
+    "description": "Status field"
+  },
+  "available": "Available",
+  "@available": {
+    "description": "Available status"
+  },
+  "requested": "Requested",
+  "@requested": {
+    "description": "Requested status"
+  },
+  "matched": "Matched",
+  "@matched": {
+    "description": "Matched status"
+  },
+  "completed": "Completed",
+  "@completed": {
+    "description": "Completed status"
+  },
+  "expired": "Expired",
+  "@expired": {
+    "description": "Expired status"
+  },
+  "myProfile": "My Profile",
+  "@myProfile": {
+    "description": "My profile title"
+  },
+  "personalInfo": "Personal Information",
+  "@personalInfo": {
+    "description": "Personal info section"
+  },
+  "contactInfo": "Contact Information",
+  "@contactInfo": {
+    "description": "Contact info section"
+  },
+  "preferences": "Preferences",
+  "@preferences": {
+    "description": "Preferences section"
+  },
+  "impact": "Impact",
+  "@impact": {
+    "description": "Impact section"
+  },
+  "donationsMade": "Donations Made",
+  "@donationsMade": {
+    "description": "Donations made count"
+  },
+  "donationsReceived": "Donations Received",
+  "@donationsReceived": {
+    "description": "Donations received count"
+  },
+  "livesImpacted": "Lives Impacted",
+  "@livesImpacted": {
+    "description": "Lives impacted count"
+  },
+  "foodSaved": "Food Saved (kg)",
+  "@foodSaved": {
+    "description": "Food saved amount"
+  },
+  "yes": "Yes",
+  "@yes": {
+    "description": "Yes button"
+  },
+  "no": "No",
+  "@no": {
+    "description": "No button"
+  },
+  "ok": "OK",
+  "@ok": {
+    "description": "OK button"
+  },
+  "close": "Close",
+  "@close": {
+    "description": "Close button"
+  },
+  "back": "Back",
+  "@back": {
+    "description": "Back button"
+  },
+  "next": "Next",
+  "@next": {
+    "description": "Next button"
+  },
+  "previous": "Previous",
+  "@previous": {
+    "description": "Previous button"
+  },
+  "done": "Done",
+  "@done": {
+    "description": "Done button"
+  },
+  "search": "Search",
+  "@search": {
+    "description": "Search button/field"
+  },
+  "filter": "Filter",
+  "@filter": {
+    "description": "Filter button"
+  },
+  "sort": "Sort",
+  "@sort": {
+    "description": "Sort button"
+  },
+  "refresh": "Refresh",
+  "@refresh": {
+    "description": "Refresh button"
+  },
+  "retry": "Retry",
+  "@retry": {
+    "description": "Retry button"
+  },
+  "error": "Error",
+  "@error": {
+    "description": "Error message"
+  },
+  "success": "Success",
+  "@success": {
+    "description": "Success message"
+  },
+  "warning": "Warning",
+  "@warning": {
+    "description": "Warning message"
+  },
+  "info": "Information",
+  "@info": {
+    "description": "Information message"
+  },
+  "pleaseEnterEmail": "Please enter your email",
+  "@pleaseEnterEmail": {
+    "description": "Email validation message"
+  },
+  "pleaseEnterValidEmail": "Please enter a valid email",
+  "@pleaseEnterValidEmail": {
+    "description": "Valid email validation message"
+  },
+  "pleaseEnterPassword": "Please enter your password",
+  "@pleaseEnterPassword": {
+    "description": "Password validation message"
+  },
+  "passwordMinLength": "Password must be at least 6 characters",
+  "@passwordMinLength": {
+    "description": "Password length validation message"
+  },
+  "pleaseEnterName": "Please enter your name",
+  "@pleaseEnterName": {
+    "description": "Name validation message"
+  },
+  "signingIn": "Signing In...",
+  "@signingIn": {
+    "description": "Sign in loading message"
+  },
+  "creatingAccount": "Creating Account...",
+  "@creatingAccount": {
+    "description": "Sign up loading message"
+  },
+  "forgotPasswordComingSoon": "Forgot password feature coming soon!",
+  "@forgotPasswordComingSoon": {
+    "description": "Forgot password coming soon message"
+  },
+  "bySigningUpAgree": "By signing up, you agree to our",
+  "@bySigningUpAgree": {
+    "description": "Terms agreement text"
+  },
+  "termsAndConditions": "Terms and Conditions",
+  "@termsAndConditions": {
+    "description": "Terms and conditions link"
+  },
+  "privacyPolicyLink": "Privacy Policy",
+  "@privacyPolicyLink": {
+    "description": "Privacy policy link"
+  },
+  "onboardingTitle1": "Share Food, Share Love",
+  "@onboardingTitle1": {
+    "description": "First onboarding screen title"
+  },
+  "onboardingDescription1": "Connect with your community by sharing surplus food and reducing waste",
+  "@onboardingDescription1": {
+    "description": "First onboarding screen description"
+  },
+  "onboardingTitle2": "Find Fresh Food",
+  "@onboardingTitle2": {
+    "description": "Second onboarding screen title"
+  },
+  "onboardingDescription2": "Discover nearby food donations and help those in need",
+  "@onboardingDescription2": {
+    "description": "Second onboarding screen description"
+  },
+  "onboardingTitle3": "Make a Difference",
+  "@onboardingTitle3": {
+    "description": "Third onboarding screen title"
+  },
+  "onboardingDescription3": "Join thousands of people making a positive impact in their communities",
+  "@onboardingDescription3": {
+    "description": "Third onboarding screen description"
+  },
+  "skip": "Skip",
+  "@skip": {
+    "description": "Skip button"
+  },
+  "getStarted": "Get Started",
+  "@getStarted": {
+    "description": "Get started button"
+  },
+  "welcomeBack": "Welcome Back!",
+  "@welcomeBack": {
+    "description": "Welcome back message"
+  },
+  "signInToContinue": "Sign in to continue with MealMates",
+  "@signInToContinue": {
+    "description": "Sign in prompt"
+  },
+  "createNewAccount": "Create a new account",
+  "@createNewAccount": {
+    "description": "Create account prompt"
+  },
+  "joinMealMates": "Join MealMates today",
+  "@joinMealMates": {
+    "description": "Join app prompt"
+  },
+  "phoneNumberHint": "Enter your phone number",
+  "@phoneNumberHint": {
+    "description": "Phone number field hint"
+  },
+  "address": "Address",
+  "@address": {
+    "description": "Address field label"
+  },
+  "city": "City",
+  "@city": {
+    "description": "City field label"
+  },
+  "state": "State",
+  "@state": {
+    "description": "State field label"
+  },
+  "zipCode": "ZIP Code",
+  "@zipCode": {
+    "description": "ZIP code field label"
+  },
+  "country": "Country",
+  "@country": {
+    "description": "Country field label"
+  },
+  "bio": "Bio",
+  "@bio": {
+    "description": "Bio field label"
+  },
+  "tellUsAboutYourself": "Tell us about yourself",
+  "@tellUsAboutYourself": {
+    "description": "Bio field hint"
+  },
+  "profilePicture": "Profile Picture",
+  "@profilePicture": {
+    "description": "Profile picture label"
+  },
+  "changePhoto": "Change Photo",
+  "@changePhoto": {
+    "description": "Change photo button"
+  },
+  "takePhoto": "Take Photo",
+  "@takePhoto": {
+    "description": "Take photo option"
+  },
+  "chooseFromGallery": "Choose from Gallery",
+  "@chooseFromGallery": {
+    "description": "Choose from gallery option"
+  },
+  "removePhoto": "Remove Photo",
+  "@removePhoto": {
+    "description": "Remove photo option"
+  },
+  "foodCategories": "Food Categories",
+  "@foodCategories": {
+    "description": "Food categories section"
+  },
+  "vegetables": "Vegetables",
+  "@vegetables": {
+    "description": "Vegetables category"
+  },
+  "fruits": "Fruits",
+  "@fruits": {
+    "description": "Fruits category"
+  },
+  "grains": "Grains",
+  "@grains": {
+    "description": "Grains category"
+  },
+  "dairy": "Dairy",
+  "@dairy": {
+    "description": "Dairy category"
+  },
+  "meat": "Meat",
+  "@meat": {
+    "description": "Meat category"
+  },
+  "beverages": "Beverages",
+  "@beverages": {
+    "description": "Beverages category"
+  },
+  "snacks": "Snacks",
+  "@snacks": {
+    "description": "Snacks category"
+  },
+  "other": "Other",
+  "@other": {
+    "description": "Other category"
+  },
+  "pickupLocation": "Pickup Location",
+  "@pickupLocation": {
+    "description": "Pickup location label"
+  },
+  "deliveryLocation": "Delivery Location",
+  "@deliveryLocation": {
+    "description": "Delivery location label"
+  },
+  "pickupTime": "Pickup Time",
+  "@pickupTime": {
+    "description": "Pickup time label"
+  },
+  "deliveryTime": "Delivery Time",
+  "@deliveryTime": {
+    "description": "Delivery time label"
+  },
+  "specialInstructions": "Special Instructions",
+  "@specialInstructions": {
+    "description": "Special instructions label"
+  },
+  "addInstructions": "Add any special instructions",
+  "@addInstructions": {
+    "description": "Special instructions hint"
+  },
+  "contactDonor": "Contact Donor",
+  "@contactDonor": {
+    "description": "Contact donor button"
+  },
+  "contactRecipient": "Contact Recipient",
+  "@contactRecipient": {
+    "description": "Contact recipient button"
+  },
+  "requestPickup": "Request Pickup",
+  "@requestPickup": {
+    "description": "Request pickup button"
+  },
+  "schedulePickup": "Schedule Pickup",
+  "@schedulePickup": {
+    "description": "Schedule pickup button"
+  },
+  "confirmPickup": "Confirm Pickup",
+  "@confirmPickup": {
+    "description": "Confirm pickup button"
+  },
+  "markAsCompleted": "Mark as Completed",
+  "@markAsCompleted": {
+    "description": "Mark as completed button"
+  },
+  "reportIssue": "Report Issue",
+  "@reportIssue": {
+    "description": "Report issue button"
+  },
+  "rateExperience": "Rate Experience",
+  "@rateExperience": {
+    "description": "Rate experience button"
+  },
+  "writeReview": "Write Review",
+  "@writeReview": {
+    "description": "Write review button"
+  },
+  "shareFeedback": "Share Feedback",
+  "@shareFeedback": {
+    "description": "Share feedback button"
+  },
+  "helpCenter": "Help Center",
+  "@helpCenter": {
+    "description": "Help center title"
+  },
+  "frequentlyAskedQuestions": "Frequently Asked Questions",
+  "@frequentlyAskedQuestions": {
+    "description": "FAQ section title"
+  },
+  "contactSupport": "Contact Support",
+  "@contactSupport": {
+    "description": "Contact support button"
+  },
+  "reportBug": "Report Bug",
+  "@reportBug": {
+    "description": "Report bug button"
+  },
+  "suggestFeature": "Suggest Feature",
+  "@suggestFeature": {
+    "description": "Suggest feature button"
+  },
+  "appVersion": "App Version",
+  "@appVersion": {
+    "description": "App version label"
+  },
+  "buildNumber": "Build Number",
+  "@buildNumber": {
+    "description": "Build number label"
+  },
+  "lastUpdated": "Last Updated",
+  "@lastUpdated": {
+    "description": "Last updated label"
+  },
+  "dataUsage": "Data Usage",
+  "@dataUsage": {
+    "description": "Data usage label"
+  },
+  "storageUsage": "Storage Usage",
+  "@storageUsage": {
+    "description": "Storage usage label"
+  },
+  "cacheSize": "Cache Size",
+  "@cacheSize": {
+    "description": "Cache size label"
+  },
+  "clearData": "Clear Data",
+  "@clearData": {
+    "description": "Clear data button"
+  },
+  "resetSettings": "Reset Settings",
+  "@resetSettings": {
+    "description": "Reset settings button"
+  },
+  "logoutConfirmation": "Are you sure you want to logout?",
+  "@logoutConfirmation": {
+    "description": "Logout confirmation message"
+  },
+  "deleteAccountConfirmation": "Are you sure you want to delete your account? This action cannot be undone.",
+  "@deleteAccountConfirmation": {
+    "description": "Delete account confirmation message"
+  },
+  "deleteAccount": "Delete Account",
+  "@deleteAccount": {
+    "description": "Delete account button"
+  },
+  "accountDeleted": "Account deleted successfully",
+  "@accountDeleted": {
+    "description": "Account deleted message"
+  },
+  "logoutSuccessful": "Logged out successfully",
+  "@logoutSuccessful": {
+    "description": "Logout success message"
+  },
+  "loginSuccessful": "Logged in successfully",
+  "@loginSuccessful": {
+    "description": "Login success message"
+  },
+  "signupSuccessful": "Account created successfully",
+  "@signupSuccessful": {
+    "description": "Signup success message"
+  },
+  "profileUpdated": "Profile updated successfully",
+  "@profileUpdated": {
+    "description": "Profile update success message"
+  },
+  "donationCreated": "Donation created successfully",
+  "@donationCreated": {
+    "description": "Donation created success message"
+  },
+  "donationUpdated": "Donation updated successfully",
+  "@donationUpdated": {
+    "description": "Donation updated success message"
+  },
+  "donationDeleted": "Donation deleted successfully",
+  "@donationDeleted": {
+    "description": "Donation deleted success message"
+  },
+  "requestSent": "Request sent successfully",
+  "@requestSent": {
+    "description": "Request sent success message"
+  },
+  "requestAccepted": "Request accepted successfully",
+  "@requestAccepted": {
+    "description": "Request accepted success message"
+  },
+  "requestRejected": "Request rejected",
+  "@requestRejected": {
+    "description": "Request rejected message"
+  },
+  "matchFound": "Match found!",
+  "@matchFound": {
+    "description": "Match found message"
+  },
+  "noMatchesFound": "No matches found",
+  "@noMatchesFound": {
+    "description": "No matches found message"
+  },
+  "searchingForMatches": "Searching for matches...",
+  "@searchingForMatches": {
+    "description": "Searching for matches message"
+  },
+  "connectionError": "Connection error. Please check your internet connection.",
+  "@connectionError": {
+    "description": "Connection error message"
+  },
+  "serverError": "Server error. Please try again later.",
+  "@serverError": {
+    "description": "Server error message"
+  },
+  "unknownError": "An unknown error occurred. Please try again.",
+  "@unknownError": {
+    "description": "Unknown error message"
+  },
+  "tryAgain": "Try Again",
+  "@tryAgain": {
+    "description": "Try again button"
+  },
+  "goBack": "Go Back",
+  "@goBack": {
+    "description": "Go back button"
+  },
+  "continueAnyway": "Continue Anyway",
+  "@continueAnyway": {
+    "description": "Continue anyway button"
+  },
+  "currency": "LKR",
+  "@currency": {
+    "description": "Sri Lankan Rupee currency code"
+  },
+  "currencySymbol": "Rs.",
+  "@currencySymbol": {
+    "description": "Sri Lankan Rupee symbol"
+  },
+  "phoneNumberFormat": "+94",
+  "@phoneNumberFormat": {
+    "description": "Sri Lankan phone number country code"
+  },
+  "phoneNumberHint": "Enter your phone number (+94xxxxxxxxx)",
+  "@phoneNumberHint": {
+    "description": "Phone number input hint with Sri Lankan format"
+  },
+  "colombo": "Colombo",
+  "@colombo": {
+    "description": "Colombo city name"
+  },
+  "kandy": "Kandy",
+  "@kandy": {
+    "description": "Kandy city name"
+  },
+  "galle": "Galle",
+  "@galle": {
+    "description": "Galle city name"
+  },
+  "jaffna": "Jaffna",
+  "@jaffna": {
+    "description": "Jaffna city name"
+  },
+  "anuradhapura": "Anuradhapura",
+  "@anuradhapura": {
+    "description": "Anuradhapura city name"
+  },
+  "kurunegala": "Kurunegala",
+  "@kurunegala": {
+    "description": "Kurunegala city name"
+  },
+  "negombo": "Negombo",
+  "@negombo": {
+    "description": "Negombo city name"
+  },
+  "ratnapura": "Ratnapura",
+  "@ratnapura": {
+    "description": "Ratnapura city name"
+  },
+  "trincomalee": "Trincomalee",
+  "@trincomalee": {
+    "description": "Trincomalee city name"
+  },
+  "batticaloa": "Batticaloa",
+  "@batticaloa": {
+    "description": "Batticaloa city name"
+  },
+  "sriLanka": "Sri Lanka",
+  "@sriLanka": {
+    "description": "Sri Lanka country name"
+  },
+  "westernProvince": "Western Province",
+  "@westernProvince": {
+    "description": "Western Province name"
+  },
+  "centralProvince": "Central Province",
+  "@centralProvince": {
+    "description": "Central Province name"
+  },
+  "southernProvince": "Southern Province",
+  "@southernProvince": {
+    "description": "Southern Province name"
+  },
+  "northernProvince": "Northern Province",
+  "@northernProvince": {
+    "description": "Northern Province name"
+  },
+  "easternProvince": "Eastern Province",
+  "@easternProvince": {
+    "description": "Eastern Province name"
+  },
+  "northWesternProvince": "North Western Province",
+  "@northWesternProvince": {
+    "description": "North Western Province name"
+  },
+  "northCentralProvince": "North Central Province",
+  "@northCentralProvince": {
+    "description": "North Central Province name"
+  },
+  "uvaProvince": "Uva Province",
+  "@uvaProvince": {
+    "description": "Uva Province name"
+  },
+  "sabaragamuwaProvince": "Sabaragamuwa Province",
+  "@sabaragamuwaProvince": {
+    "description": "Sabaragamuwa Province name"
+  }
+}

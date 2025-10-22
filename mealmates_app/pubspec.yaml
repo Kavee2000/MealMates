@@ -1,0 +1,230 @@
+# =============================================================================
+# MEALMATES APP - PROJECT DEPENDENCIES AND CONFIGURATION
+# =============================================================================
+# This file defines all dependencies, configurations, and project settings
+# for the MealMates Flutter application. It serves as the blueprint for
+# building and running the application.
+#
+# KEY DEPENDENCIES BY CATEGORY:
+# - State Management: Provider for reactive UI updates
+# - Firebase Suite: Complete backend infrastructure
+# - Location Services: GPS, geocoding, and proximity calculations
+# - UI Components: Material Design and custom widgets
+# - Data Persistence: Local storage and database operations
+# - Notifications: Push and local notification handling
+# - Image Handling: Picker, storage, and display capabilities
+#
+# TECHNICAL STACK:
+# - Flutter SDK: ^3.9.0 (Latest stable version)
+# - Dart Language: Strongly typed, object-oriented programming
+# - Firebase: Google's mobile and web application platform
+# - Provider: Flutter's recommended state management solution
+#
+# BUILD CONFIGURATION:
+# - Version: 1.0.0+1 (Semantic versioning with build number)
+# - Platform Support: Android, iOS, Web, Desktop
+# - Asset Management: Images, fonts, and other resources
+#
+# ===== VIVA TIP: EASY CHANGES FOR PANEL =====
+# - App name: Line 29 (change 'mealmates_app' to 'foodshare_app', etc.)
+# - App description: Line 30 (change description text)
+# - Version number: Line 47 (change '1.0.0+1' to '2.0.0+1', etc.)
+# - Dependencies: Lines 61-130 (add/remove dependencies)
+# - Asset paths: Lines 170-171 (change asset folder paths)
+# =============================================================================
+
+name: mealmates_app # VIVA TIP: CHANGE THIS - App name (can change to 'foodshare_app', 'mealconnect_app', etc.)
+description: "MealMates - Share Food, Share Love. A platform for food sharing and reducing waste." # VIVA TIP: CHANGE THIS - App description (can change to different description)
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1 # VIVA TIP: CHANGE THIS - Version number (can change to '2.0.0+1', '1.1.0+2', etc.)
+
+environment:
+  sdk: ^3.9.0
+
+# =============================================================================
+# DEPENDENCIES SECTION
+# =============================================================================
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  # ===== FLUTTER CORE =====
+  # Essential Flutter framework and SDK components
+  
+  flutter:
+    sdk: flutter
+  
+  flutter_localizations:
+    sdk: flutter
+
+  # ===== UI AND ICONS =====
+  # User interface components and visual elements
+  
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+  
+  # ===== STATE MANAGEMENT =====
+  # Provider pattern implementation for reactive UI updates
+  
+  provider: ^6.1.2  # Flutter's recommended state management solution
+  
+  # ===== LOCAL STORAGE =====
+  # Data persistence and local caching capabilities
+  
+  shared_preferences: ^2.2.3  # Key-value storage for app preferences and settings
+  
+  # ===== FIREBASE BACKEND SUITE =====
+  # Complete backend infrastructure for authentication, database, and services
+  
+  firebase_core: ^4.1.0        # Core Firebase functionality and initialization
+  firebase_auth: ^6.0.2        # User authentication and session management
+  cloud_firestore: ^6.0.1      # NoSQL database with real-time synchronization
+  firebase_storage: ^13.0.1    # File storage for images and documents
+  firebase_messaging: ^16.0.1 # Push notification service for real-time updates
+  firebase_analytics: ^12.0.1  # Analytics and user behavior tracking
+  
+  # ===== NOTIFICATION SYSTEM =====
+  # Local and push notification handling
+  
+  flutter_local_notifications: ^19.4.1  # In-app notification display and management
+  
+  # ===== LOCATION SERVICES =====
+  # GPS, geocoding, and location-based features
+  
+  geolocator: ^14.0.2  # GPS location services and permission handling
+  geocoding: ^4.0.0    # Address-to-coordinate conversion and reverse geocoding
+  google_maps_flutter: ^2.5.0  # Google Maps integration for interactive maps
+  flutter_map: ^8.2.1  # OpenStreetMap integration for interactive maps
+  latlong2: ^0.9.1     # Coordinate handling for OpenStreetMap
+  
+  # ===== SYSTEM INTEGRATION =====
+  # Platform integration and external app communication
+  
+  url_launcher: ^6.2.2  # Launch external URLs, phone calls, and apps
+  share_plus: ^12.0.0   # Social media sharing functionality
+  
+  # ===== IMAGE HANDLING =====
+  # Image capture, processing, and storage capabilities
+  
+  image_picker: ^1.0.7      # Camera and gallery image selection
+  path: ^1.9.0              # File path manipulation and management
+  permission_handler: ^12.0.1  # Runtime permission handling
+  
+  # ===== UTILITIES =====
+  # Helper libraries for common programming tasks
+  
+  intl: ^0.20.2  # Internationalization and date/time formatting
+  http: ^1.1.0   # HTTP requests for ImageBB API integration
+
+# =============================================================================
+# DEVELOPMENT DEPENDENCIES
+# =============================================================================
+# These dependencies are only needed during development and testing
+# They are not included in the production build
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # ===== CODE QUALITY =====
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^6.0.0
+
+  # ===== APP ICON GENERATION =====
+  # Generate app icons for all platforms from a single source image
+  flutter_launcher_icons: ^0.13.1
+
+# =============================================================================
+# FLUTTER CONFIGURATION
+# =============================================================================
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+  generate: true
+
+  # ===== MATERIAL DESIGN =====
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # ===== ASSET MANAGEMENT =====
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/images/  # Image assets for the application
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/to/resolution-aware-images
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+
+  # ===== FONT CONFIGURATION =====
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
+
+# =============================================================================
+# FLUTTER LAUNCHER ICONS CONFIGURATION
+# =============================================================================
+# Generate app icons for all platforms from the source logo
+# Run: flutter pub get && flutter pub run flutter_launcher_icons:main
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  web:
+    generate: true
+    image_path: "assets/logo/app_logo.png"
+    background_color: "#2E7D32"
+    theme_color: "#4CAF50"
+  windows:
+    generate: true
+    image_path: "assets/logo/app_logo.png"
+    icon_size: 48
+  macos:
+    generate: true
+    image_path: "assets/logo/app_logo.png"
+  image_path: "assets/logo/app_logo.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#2E7D32"
+  adaptive_icon_foreground: "assets/logo/app_logo.png"

@@ -1,0 +1,31 @@
+rules_version = '2';
+
+// Craft rules based on data in your Firestore database
+// allow write: if firestore.get(
+//    /databases/(default)/documents/users/$(request.auth.uid)).data.isAdmin;
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Allow users to upload their own profile images
+    match /users/{userId}/profile/{allPaths=**} {
+      allow read: if true; // Public read for profile images
+      allow write: if request.auth != null && request.auth.uid == userId;
+    }
+    
+    // Allow users to upload donation images
+    match /donations/{donationId}/{allPaths=**} {
+      allow read: if true; // Public read for donation images
+      allow write: if request.auth != null;
+    }
+    
+    // Allow users to upload advertisement images
+    match /advertisements/{advertisementId}/{allPaths=**} {
+      allow read: if true; // Public read for advertisement images
+      allow write: if request.auth != null;
+    }
+    
+    // Deny all other access
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+  }
+}
